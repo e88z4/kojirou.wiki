@@ -1,0 +1,29 @@
+Generate e-books from MangaDex in multiple formats
+Usage:
+  kojirou [flags..] <identifier>
+
+Options:
+  -t, --file-type           Output file type(s), e.g. mobi,epub,kepub
+  -l, --language            Language for chapter downloads
+  -r, --rank                Chapter ranking method to use
+  -a, --autocrop            Crop whitespace from pages automatically
+  -w, --widepage            Split wide pages automatically
+  -k, --kindle-folder-mode  Generate folder structure for Kindle devices
+  -p, --left-to-right       Make reading direction left to right
+  -n, --fill-volume-number  Fill volume number with leading zeros in title
+  -s, --data-saver          Download lower quality images to save space
+  -d, --dry-run             Disable writing of any files
+  -o, --out                 Output directory
+  -f, --force               Overwrite existing volumes
+  -D, --disk                Load additional content from disk
+
+Filters:
+  -V, --volumes             Volume identifiers for chapter downloads
+  -C, --chapters            Chapter identifiers for chapter downloads
+  -G, --groups              Scantlation groups for chapter downloads
+
+Flags:
+  -R, --help-ranking        Help for chapter ranking
+  -F, --help-filter         Help for chapter filtering
+  -h, --help                Help for kojirou
+  -v, --version             Version for kojirou
